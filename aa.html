@@ -1,0 +1,58 @@
+<<!DOCTYPE html>
+<html>
+<head>
+  <title>E-Commerce Website</title>
+  <link rel="stylesheet" href="nm.css">
+</head>
+<body>
+
+<!-- LOGIN SCREEN -->
+<div id="loginPage">
+  <h2>Login</h2>
+  <input type="text" id="username" placeholder="Enter username">
+  <input type="password" id="password" placeholder="Enter password">
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- MAIN STORE -->
+<div id="storePage" class="hidden">
+
+  <h1>Product Store</h1>
+  <button onclick="showCart()">🛒 View Cart (<span id="cartCount">0</span>)</button>
+
+  <div id="productList"></div>
+
+</div>
+
+<!-- CART PAGE -->
+<div id="cartPage" class="hidden">
+  <h2>Your Cart</h2>
+  <div id="cartItems"></div>
+
+  <h3 id="total"></h3>
+
+  <button onclick="checkout()">Proceed to Checkout</button>
+  <button onclick="backToStore()">Back</button>
+</div>
+
+<!-- PAYMENT PAGE -->
+<div id="paymentPage" class="hidden">
+  <h2>Payment</h2>
+  <p>Enter Card Details (Fake)</p>
+
+  <input placeholder="Card Number">
+  <input placeholder="CVV">
+
+  <button onclick="payNow()">Pay Now</button>
+</div>
+
+<!-- SUCCESS -->
+<div id="successPage" class="hidden">
+  <h1>✅ Payment Successful!</h1>
+  <p>Your order has been placed.</p>
+  <button onclick="backToStore()">Continue Shopping</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
